@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/TASK/Chassis_task.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/TASK/INS_task.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/TASK/INS_task.h" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/TASK/Information_task.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/TASK/Information_task.h" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/TASK/USB_task.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/application/CAN_receive.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/application/CAN_receive.h" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/application/kalman.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/application/kalman.h" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/application/remote_control.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/application/remote_control.h" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/bsp/bsp_rc.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/algorithm/AHRS.h" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/algorithm/AHRS_middleware.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/algorithm/AHRS_middleware.h" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/controller/controller.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/controller/pid.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/controller/pid.h" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/devices/BMI088driver.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/devices/BMI088driver.h" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/devices/ist8310driver.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/devices/ist8310driver.h" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/devices/ist8310driver_middleware.c" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/devices/ist8310driver_middleware.h" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/components/devices/transfer_function.h" charset="GBK" />
+  </component>
+</project>
